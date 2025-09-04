@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadoras</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <section class="calculadora">
+      <h1>CALCULADORA</h1>
+      <label for="n1">N1:</label>
+      <input type="number" id="n1" required />
+
+      <label for="n2">N2:</label>
+      <input type="number" id="n2" required />
+
+      <label for="oper">Operador:</label>
+      <select name="oper" id="oper">
+        <option value="1">+</option>
+        <option value="2">-</option>
+        <option value="3">*</option>
+        <option value="4">/</option>
+      </select>
+
+      <center>
+        <button
+          type="button"
+          onclick="calcular(oper.value, n1.value, n2.value)"
+        >
+          Calcular
+        </button>
+      </center>
+    </section>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
